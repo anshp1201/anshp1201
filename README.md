@@ -38,7 +38,7 @@ I enjoy working across the stack — from designing APIs and backend systems to 
 
 ### - [📈 Stock Price Forecast & Tracking System]  
 ### - [☁ Cloud-Hosted Anonymous Message Board] 
-### - [🎉 Event Finder Website (Prototype)]
+### - [🎉 Hobby Website (UI Prototype)]
 
 ---
 ### Academic Foundation
