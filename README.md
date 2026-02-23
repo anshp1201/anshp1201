@@ -10,7 +10,7 @@
 
 Computer Science graduate (BSc, 2:1) with strong foundations 
 
-I like keeping things simple, reliable, and elegant — the kind of code you enjoy working with every day.
+I like keeping things simple, reliable, and consistent
 
 I enjoy working across the stack — from designing APIs and backend systems to creating intuitive interfaces — and I thrive in teams where I can learn, grow, and contribute to meaningful projects.
 
