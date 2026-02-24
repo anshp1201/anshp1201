@@ -8,7 +8,7 @@
 
 ## About Me
 
-Computer Science graduate (BSc, 2:1) with strong foundations 
+Computer Science graduate (BSc, 2:1)
 
 I like keeping things simple, reliable, and consistent
 
@@ -36,9 +36,9 @@ I enjoy working across the stack — from designing APIs and backend systems to 
 
 ## Key Projects
 
-### - [📈 Stock Price Forecast & Tracking System]  
-### - [☁ Cloud-Hosted Anonymous Message Board] 
-### - [🎉 Hobby Website (UI Prototype)]
+### - 📈 Stock Price Forecast & Tracking System [:arrow_upper_right:](https://github.com/anshp1201/Stock-Tracking-and-forecast)  
+### - ☁ Cloud-Hosted Anonymous Message Board [:arrow_upper_right:](https://github.com/anshp1201/cloud-forum-application)
+### - 🎉 Hobby Website (UI Prototype) [:arrow_upper_right:](https://github.com/anshp1201/Hobby-Website-Prototype)
 
 ---
 ### Academic Foundation
